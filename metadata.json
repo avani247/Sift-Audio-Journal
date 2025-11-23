@@ -1,0 +1,7 @@
+{
+  "name": "Sift",
+  "description": "A neo-brutalist intelligent audio journal that tracks your mood and goals.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
